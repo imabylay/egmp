@@ -1,0 +1,20 @@
+[
+  {
+    "board_name": "Board 1",
+    "client_name": "KIA",
+    "city": "Almaty",
+    "address": "Al-Farabi Ave / Dostyk Ave",
+    "template_path": "templates/board1.jpg",
+    "banner_path": "banners/kia.png",
+    "active": true
+  },
+  {
+    "board_name": "Board 2",
+    "client_name": "Dossor",
+    "city": "Almaty",
+    "address": "Seifullin Ave / Abay Ave",
+    "template_path": "templates/board2.jpg",
+    "banner_path": "banners/dossor.png",
+    "active": true
+  }
+]
